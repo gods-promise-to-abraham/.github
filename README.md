@@ -1,1 +1,3 @@
-# .github
+# *God’s Promise to Abraham: Abraham’s Epic Journey of Faith*
+## *Witness God’s promise to Abraham come to life! Experience the action-packed story of faith, stars, and miracles as seen in The Action Bible. Discover how one man’s "Yes" changed history. Experience faith, covenant, and God’s unstoppable plan for humanity in this exciting Bible web story.* [More details…](https://spiritualkhazaana.com/web-stories/gods-promise-to-abraham/)
+## #FaithHeroes #GodsPromises #abrahampromise #faithstory #biblestories #genesiscovenant #mountmoriah #howdidgodpromiseabrahamdescendants #abrahamisaacsacrificestory #fatheroffaithbible #whathappenednextchangedhistroy #yourinheritancetoday #impossiblepromise #GodspromisetoAbraham #AbrahamcovenantBiblestory #Godscovenantexplained #Biblestoriesexplainedforbeginners #ActionBibleAbrahamstory #FaithofAbrahamBible #GodspromiseBiblewebstory
